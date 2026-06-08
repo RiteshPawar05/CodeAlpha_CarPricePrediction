@@ -63,5 +63,5 @@ The **Random Forest Regressor** outperformed the others, achieving the highest R
 - Deploy the Random Forest model via a Streamlit web application so users can easily input their car details and get an instant estimated selling price.
 
 ## Author
-[Your Name]  
+Ritesh Pawar  
 Data Science Intern at CodeAlpha
